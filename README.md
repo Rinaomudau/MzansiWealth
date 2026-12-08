@@ -10,14 +10,24 @@ It is written in plain JavaScript with no frameworks, no libraries and no build 
 
 | | |
 |---|---|
-| ![Overview](docs/screenshots/01-overview.png) | ![Ask Stacy](docs/screenshots/02-ask-stacy.png) |
+| ![Overview](docs/screenshots/00-overview/01-overview-dashboard.png) | ![Ask Stacy](docs/screenshots/01-ask-stacy/01-coach-read-and-biggest-moves.png) |
 | **Overview and wealth score** | **Ask Stacy, the on-device money guide** |
-| ![Take-home pay](docs/screenshots/03-take-home-pay.png) | ![What if](docs/screenshots/04-what-if.png) |
-| **Take-home pay using SARS rules** | **What if: range of possible futures** |
-| ![Two-pot withdrawals](docs/screenshots/05-two-pot-withdrawals.png) | ![Stokvel planner](docs/screenshots/06-stokvel-planner.png) |
-| **Two-pot withdrawals** | **Stokvel planner** |
-| ![Financial Literacy Academy](docs/screenshots/07-financial-literacy-academy.png) | ![Languages](docs/screenshots/08-languages.png) |
-| **Financial Literacy Academy** | **11 South African languages** |
+| ![Tell us about you](docs/screenshots/02-tell-us-about-you/01-profile-basics.png) | ![Take-home pay](docs/screenshots/03-take-home-pay/01-take-home-summary-and-adjustments.png) |
+| **Tell us about you** | **Take-home pay using SARS rules** |
+| ![Savings and expenses](docs/screenshots/04-savings-and-expenses/01-budget-split.png) | ![How you compare](docs/screenshots/05-how-you-compare/01-peer-comparison-bars.png) |
+| **Savings and expenses** | **How you compare with peers** |
+| ![What if](docs/screenshots/06-what-if/02-range-of-futures-chart.png) | ![Two-pot withdrawals](docs/screenshots/07-two-pot-withdrawals/01-pots-and-withdrawal-input.png) |
+| **What if: range of possible futures** | **Two-pot withdrawals** |
+| ![Pick your goals](docs/screenshots/08-pick-your-goals/01-goals-selection.png) | ![Stokvel planner](docs/screenshots/09-stokvel-planner/01-stokvel-setup-and-payout.png) |
+| **Pick your goals** | **Stokvel planner** |
+| ![Money words](docs/screenshots/10-money-words/01-glossary-terms.png) | ![Action plan](docs/screenshots/11-action-plan/01-checklist-and-tax-benefits.png) |
+| **Money words** | **Action plan and tax benefits** |
+| ![Backup and print](docs/screenshots/12-backup-and-print/01-backup-restore-and-pdf.png) | ![Languages](docs/screenshots/13-multilingual/02-tshivenda-overview.png) |
+| **Backup, restore and print** | **11 South African languages** |
+| ![Financial Literacy Academy](docs/screenshots/14-financial-literacy-academy/01-academy-hero-and-paths.png) | ![Academy courses](docs/screenshots/14-financial-literacy-academy/02-courses-beginner.png) |
+| **Financial Literacy Academy** | **Academy course catalogue** |
+
+> All 30 walkthrough screenshots are organized by section under `docs/screenshots/` (`00-overview/` through `14-financial-literacy-academy/`).
 
 ## What it does
 
@@ -76,6 +86,7 @@ or `npm test`. The 21 tests cover rand formatting, the tax calculation, the simu
 ```
 index.html               page structure
 css/styles.css           styles (system fonts only)
+docs/screenshots/        organized walkthrough screenshots by feature
 js/helpers.js            DOM shortcuts and rand formatting
 js/i18n.js               language support
 js/lang/*.js             one translation file per language
